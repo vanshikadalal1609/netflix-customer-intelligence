@@ -1,0 +1,10 @@
+{
+  "sklearn_version": "1.6.1",
+  "models": {
+    "churn": {"status": "PASS", "rows_smoke_tested": 100, "input_features": 23},
+    "clv_v2": {"status": "PASS", "rows_smoke_tested": 100, "input_features": 18},
+    "segmentation": {"status": "PASS", "rows_smoke_tested": 100, "input_features": 8, "clusters_observed": [0, 1, 2]}
+  },
+  "status": "PASS",
+  "evidence_note": "Copied from the user's Google Colab runtime verification output. This is inference smoke-test evidence, not independent model-performance validation."
+}
